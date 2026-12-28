@@ -18,7 +18,7 @@ from pathlib import Path
 USERNAME = "codecrafter34"
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
-COLORS = ["#17152B", "#342452", "#584078", "#8A62B8", "#C28BEB"]
+COLORS = ["#0D171B", "#10332B", "#145543", "#138B69", "#00E5A0"]
 
 
 class ContributionCalendarParser:
@@ -159,12 +159,12 @@ def svg_header(width: int, height: int, title: str, description: str) -> list[st
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none" role="img" aria-labelledby="title desc">',
         f"  <title id=\"title\">{html.escape(title)}</title>",
         f"  <desc id=\"desc\">{html.escape(description)}</desc>",
-        '  <defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#55E6F2"/><stop offset=".52" stop-color="#9A7BFF"/><stop offset="1" stop-color="#F472B6"/></linearGradient></defs>',
-        '  <rect width="100%" height="100%" rx="18" fill="#100F20" stroke="#3B3156"/>',
+        '  <defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00E5A0"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>',
+        '  <rect width="100%" height="100%" rx="18" fill="#080D12" stroke="#203438"/>',
     ]
 
 
-def text(x: int, y: int, value: str, *, size: int = 12, color: str = "#E9E4F5", weight: int = 400) -> str:
+def text(x: int, y: int, value: str, *, size: int = 12, color: str = "#E2ECE9", weight: int = 400) -> str:
     return (
         f'<text x="{x}" y="{y}" fill="{color}" font-family="Inter,Segoe UI,Arial,sans-serif" '
         f'font-size="{size}" font-weight="{weight}">{html.escape(value)}</text>'
@@ -194,8 +194,8 @@ def write_stats(contributions: list[tuple[date, int]], public_repos: int, follow
         f"{total} contributions in the last year, {current} day current streak, {longest} day longest streak.",
     )
     output += [
-        f"  {text(30, 32, 'GITHUB ACTIVITY', size=12, color='#AAA2C0', weight=600)}",
-        f"  {text(1070, 32, 'LAST 365 DAYS', size=10, color='#827B9D', weight=500)}",
+        f"  {text(30, 32, 'GITHUB ACTIVITY', size=12, color='#A4B7B2', weight=600)}",
+        f"  {text(1070, 32, 'LAST 365 DAYS', size=10, color='#738984', weight=500)}",
     ]
     metrics = [
         ("CONTRIBUTIONS", str(total)),
@@ -208,16 +208,16 @@ def write_stats(contributions: list[tuple[date, int]], public_repos: int, follow
         x = 30 + index * 210
         output.extend(
             [
-                f"  {text(x, 75, label, size=9, color='#8F87A9', weight=600)}",
-                f'  <text x="{x}" y="105" fill="#F6F2FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="650">{html.escape(value)}</text>',
+                f"  {text(x, 75, label, size=9, color='#80948F', weight=600)}",
+                f'  <text x="{x}" y="105" fill="#F0F7F4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="650">{html.escape(value)}</text>',
             ]
         )
-    output.append('  <path d="M30 124H1070" stroke="#302943"/>')
+    output.append('  <path d="M30 124H1070" stroke="#203034"/>')
     output.extend(f"  {cell}" for cell in contribution_cells(contributions, x=32, y=145, cell=14, gap=5))
     output.extend(
         [
-            f"  {text(30, 298, contributions[0][0].strftime('%b %Y'), size=9, color='#827B9D')}",
-            f"  {text(1010, 298, contributions[-1][0].strftime('%b %Y'), size=9, color='#827B9D')}",
+            f"  {text(30, 298, contributions[0][0].strftime('%b %Y'), size=9, color='#738984')}",
+            f"  {text(1010, 298, contributions[-1][0].strftime('%b %Y'), size=9, color='#738984')}",
             "</svg>",
         ]
     )
@@ -231,12 +231,12 @@ def write_languages(languages: list[tuple[str, int]]) -> None:
         "Most-used languages across recent public GitHub repositories",
         "Language share by bytes in up to 25 recently updated, non-fork, non-archived public repositories.",
     )
-    output.append(f"  {text(30, 32, 'LANGUAGE MIX', size=12, color='#AAA2C0', weight=600)}")
-    output.append(f"  {text(1070, 32, 'TOP 25 RECENT PUBLIC REPOSITORIES · BYTES', size=9, color='#827B9D', weight=500)}")
+    output.append(f"  {text(30, 32, 'LANGUAGE MIX', size=12, color='#A4B7B2', weight=600)}")
+    output.append(f"  {text(1070, 32, 'TOP 25 RECENT PUBLIC REPOSITORIES · BYTES', size=9, color='#738984', weight=500)}")
     total = sum(count for _, count in languages) or 1
     bar_x, bar_y, bar_width, bar_height = 30, 56, 1040, 10
     cursor = bar_x
-    palette = ["#55E6F2", "#9A7BFF", "#F472B6", "#6EE7B7", "#F6C177", "#7CA9FF"]
+    palette = ["#00E5A0", "#22D3EE", "#78F0C7", "#54B9C7", "#B4E8D9", "#7CBFAD"]
     for index, (_, count) in enumerate(languages):
         segment = bar_width * count / total
         output.append(
@@ -245,8 +245,8 @@ def write_languages(languages: list[tuple[str, int]]) -> None:
         )
         cursor += segment
     if not languages:
-        output.append(f'<rect x="{bar_x}" y="{bar_y}" width="{bar_width}" height="{bar_height}" rx="5" fill="#302943"/>')
-        output.append(f"  {text(30, 91, 'No public repository language data was available.', size=11, color='#B8B0CA')}")
+        output.append(f'<rect x="{bar_x}" y="{bar_y}" width="{bar_width}" height="{bar_height}" rx="5" fill="#203034"/>')
+        output.append(f"  {text(30, 91, 'No public repository language data was available.', size=11, color='#A4B7B2')}")
     else:
         for index, (language, count) in enumerate(languages):
             x = 32 + (index % 3) * 350
@@ -258,7 +258,7 @@ def write_languages(languages: list[tuple[str, int]]) -> None:
                 f'font-size="12">{html.escape(language)}</text>'
             )
             output.append(
-                f'  <text x="{x + 316}" y="{y}" text-anchor="end" fill="#A9A1BD" '
+                f'  <text x="{x + 316}" y="{y}" text-anchor="end" fill="#9AAFA9" '
                 f'font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">{percentage:.1f}%</text>'
             )
     output.append("</svg>")
@@ -280,7 +280,7 @@ def write_snake(contributions: list[tuple[date, int]]) -> None:
     )
     output.extend(
         [
-            f"  {text(30, 30, 'CONTRIBUTION SNAKE', size=11, color='#AAA2C0', weight=600)}",
+            f"  {text(30, 30, 'CONTRIBUTION SNAKE', size=11, color='#A4B7B2', weight=600)}",
             '  <path id="snake-path" d="',
         ]
     )
@@ -302,7 +302,7 @@ def write_snake(contributions: list[tuple[date, int]]) -> None:
             '  <path d="M',
             "    " + " L".join(path_points),
             '" fill="none" stroke="url(#accent)" stroke-opacity=".26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
-            '  <circle r="5" fill="#F7F1FF" stroke="#55E6F2" stroke-width="2">',
+            '  <circle r="5" fill="#F0F7F4" stroke="#22D3EE" stroke-width="2">',
             '    <animateMotion dur="22s" repeatCount="indefinite"><mpath href="#snake-path"/></animateMotion>',
             "  </circle>",
             "</svg>",

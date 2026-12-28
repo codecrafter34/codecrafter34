@@ -1,10 +1,6 @@
 <div align="center">
 
-![Saksham Gupta — Full Stack Developer, Competitive Programmer, Generative AI Enthusiast](assets/banner.svg)
-
-**Full Stack Developer · Competitive Programmer · Generative AI Enthusiast**
-
-**B.Tech IT · IIIT Sonepat**
+![Saksham Gupta — Algorithm Architect, Full Stack Developer, Competitive Programmer, Generative AI Explorer](assets/banner.svg)
 
 [LinkedIn](https://www.linkedin.com/in/saksham-gupta-813869287/) · [Portfolio](https://saksham-portfolio-phi.vercel.app/) · [Codolio](https://codolio.com/profile/codecraftersam)
 
@@ -12,49 +8,49 @@
 
 ## About
 
-I’m Saksham, a B.Tech IT student at IIIT Sonepat who enjoys turning complex problems into thoughtful, reliable software. I’m passionate about problem solving, full-stack development, building scalable applications, and exploring practical uses of Generative AI.
+I’m Saksham, a B.Tech IT student at IIIT Sonepat who enjoys finding elegant solutions to hard problems. I turn algorithmic thinking into thoughtful full-stack products, scalable applications, and practical Generative AI experiences.
 
 ## Tech stack
 
 **Languages**
 
-![C](https://img.shields.io/badge/C-5B8DEF?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-6495ED?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F0DB4F?style=for-the-badge&logo=javascript&logoColor=222222)
-![SQL](https://img.shields.io/badge/SQL-7B61A8?style=for-the-badge&logo=postgresql&logoColor=white)
+![C](https://img.shields.io/badge/C-10221F?style=for-the-badge&logo=c&logoColor=00E5A0)
+![C++](https://img.shields.io/badge/C%2B%2B-10221F?style=for-the-badge&logo=cplusplus&logoColor=00E5A0)
+![Python](https://img.shields.io/badge/Python-102127?style=for-the-badge&logo=python&logoColor=22D3EE)
+![JavaScript](https://img.shields.io/badge/JavaScript-102127?style=for-the-badge&logo=javascript&logoColor=22D3EE)
+![SQL](https://img.shields.io/badge/SQL-10221F?style=for-the-badge&logo=postgresql&logoColor=00E5A0)
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![React](https://img.shields.io/badge/React-102127?style=for-the-badge&logo=react&logoColor=22D3EE)
+![Next.js](https://img.shields.io/badge/Next.js-102127?style=for-the-badge&logo=nextdotjs&logoColor=EAF4F1)
+![HTML](https://img.shields.io/badge/HTML5-10221F?style=for-the-badge&logo=html5&logoColor=00E5A0)
+![CSS](https://img.shields.io/badge/CSS3-102127?style=for-the-badge&logo=css3&logoColor=22D3EE)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-102127?style=for-the-badge&logo=tailwindcss&logoColor=22D3EE)
 
 **Backend & data**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-444444?style=for-the-badge&logo=express&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-805AD5?style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![IBM Cloudant](https://img.shields.io/badge/IBM_Cloudant-1261FE?style=for-the-badge&logo=ibmcloud&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-10221F?style=for-the-badge&logo=nodedotjs&logoColor=00E5A0)
+![Express.js](https://img.shields.io/badge/Express.js-102127?style=for-the-badge&logo=express&logoColor=EAF4F1)
+![REST APIs](https://img.shields.io/badge/REST_APIs-102127?style=for-the-badge&logoColor=22D3EE)
+![MongoDB](https://img.shields.io/badge/MongoDB-10221F?style=for-the-badge&logo=mongodb&logoColor=00E5A0)
+![MySQL](https://img.shields.io/badge/MySQL-102127?style=for-the-badge&logo=mysql&logoColor=22D3EE)
+![IBM Cloudant](https://img.shields.io/badge/IBM_Cloudant-102127?style=for-the-badge&logo=ibmcloud&logoColor=22D3EE)
 
 **Generative AI**
 
-![Generative AI](https://img.shields.io/badge/Generative_AI-7B61FF?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-AD5CF5?style=for-the-badge)
-![IBM Granite](https://img.shields.io/badge/IBM_Granite-1261FE?style=for-the-badge&logo=ibm&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![IBM watsonx.ai](https://img.shields.io/badge/IBM_watsonx.ai-1261FE?style=for-the-badge&logo=ibm&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-10221F?style=for-the-badge&logoColor=00E5A0)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-102127?style=for-the-badge&logoColor=22D3EE)
+![IBM Granite](https://img.shields.io/badge/IBM_Granite-10221F?style=for-the-badge&logo=ibm&logoColor=00E5A0)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-102127?style=for-the-badge&logo=googlegemini&logoColor=22D3EE)
+![IBM watsonx.ai](https://img.shields.io/badge/IBM_watsonx.ai-10221F?style=for-the-badge&logo=ibm&logoColor=00E5A0)
 
 **Tools**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-10221F?style=for-the-badge&logo=git&logoColor=00E5A0)
+![GitHub](https://img.shields.io/badge/GitHub-102127?style=for-the-badge&logo=github&logoColor=22D3EE)
 
-## Featured projects
+## Selected engineering work
 
 | Project | Overview |
 | --- | --- |
@@ -88,9 +84,9 @@ The activity cards are generated from GitHub’s public profile and repository d
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saksham-gupta-813869287/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7B61FF?style=flat-square&logo=vercel&logoColor=white)](https://saksham-portfolio-phi.vercel.app/)
-[![Codolio](https://img.shields.io/badge/Codolio-Profile-EC4899?style=flat-square)](https://codolio.com/profile/codecraftersam)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-102127?style=flat-square&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/saksham-gupta-813869287/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-10221F?style=flat-square&logo=vercel&logoColor=00E5A0)](https://saksham-portfolio-phi.vercel.app/)
+[![Codolio](https://img.shields.io/badge/Codolio-Profile-102127?style=flat-square&logoColor=22D3EE)](https://codolio.com/profile/codecraftersam)
 
 <div align="center">
 
