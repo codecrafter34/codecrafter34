@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Saksham Gupta — Developer portfolio banner</title>
+  <desc id="desc">A dark navy and violet developer banner with a C++ introduction and animated audio equalizer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="42" y1="8" x2="1148" y2="402" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090D1C"/>
+      <stop offset=".54" stop-color="#15112C"/>
+      <stop offset="1" stop-color="#24123A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="78" y1="70" x2="674" y2="327" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55E6F2"/>
+      <stop offset=".55" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="bars" x1="780" y1="166" x2="1113" y2="265" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#51E4ED"/>
+      <stop offset=".5" stop-color="#9A7BFF"/>
+      <stop offset="1" stop-color="#F17DBA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 204 -467 0 976 98)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7647B8" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#7647B8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" stroke="#B6B8FF" stroke-opacity=".075"/>
+    </pattern>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <clipPath id="typing">
+      <rect x="91" y="164" width="0" height="32">
+        <animate attributeName="width" values="0;205;205;0;0" keyTimes="0;.32;.68;.94;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="round">
+      <rect width="1200" height="390" rx="26"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="390" fill="url(#bg)"/>
+    <rect width="1200" height="390" fill="url(#glow)"/>
+    <rect width="1200" height="390" fill="url(#grid)"/>
+    <circle cx="956" cy="176" r="129" fill="#8054D8" fill-opacity=".08" filter="url(#blur)"/>
+
+    <circle cx="84" cy="65" r="2.5" fill="#55E6F2">
+      <animate attributeName="opacity" values=".25;1;.25" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="688" cy="63" r="2" fill="#F472B6">
+      <animate attributeName="opacity" values=".15;.9;.15" dur="4.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="730" cy="306" r="2.5" fill="#A78BFA">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1140" cy="85" r="2" fill="#55E6F2">
+      <animate attributeName="opacity" values=".15;.8;.15" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="74" y="70" fill="#A6A3C4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="3">DEVELOPER PROFILE  /  01</text>
+    <text x="70" y="145" fill="#F8F7FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="-2.3">Saksham Gupta</text>
+    <text x="91" y="187" clip-path="url(#typing)" fill="#D4D0E9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="500">Full Stack Developer</text>
+    <rect x="91" y="169" width="3" height="24" rx="1.5" fill="url(#accent)">
+      <animate attributeName="x" values="91;294;294;91;91" keyTimes="0;.32;.68;.94;1" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+    <text x="74" y="226" fill="#55E6F2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14" font-weight="600">B.Tech IT  ·  IIIT Sonepat</text>
+
+    <rect x="72" y="250" width="630" height="99" rx="13" fill="#0A0D1A" fill-opacity=".62" stroke="#8781B6" stroke-opacity=".27"/>
+    <circle cx="91" cy="269" r="3.5" fill="#F472B6"/>
+    <circle cx="103" cy="269" r="3.5" fill="#F6C177"/>
+    <circle cx="115" cy="269" r="3.5" fill="#55E6F2"/>
+    <text x="91" y="296" fill="#C792EA" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">#include <tspan fill="#89DDFF">&lt;iostream&gt;</tspan></text>
+    <text x="91" y="321" fill="#C3CCD9" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14"><tspan fill="#C792EA">int</tspan> <tspan fill="#82AAFF">main</tspan><tspan fill="#C3CCD9">() { </tspan><tspan fill="#C3CCD9">build</tspan><tspan fill="#C3CCD9">(); </tspan><tspan fill="#89DDFF">return</tspan><tspan fill="#F78C6C"> 0</tspan><tspan fill="#C3CCD9">; }</tspan></text>
+    <rect x="523" y="311" width="7" height="13" rx="1" fill="#55E6F2">
+      <animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="800" y="103" fill="#B6B0D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="2.4">IN THE FLOW</text>
+    <text x="1098" y="103" text-anchor="end" fill="#8984A8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11">C++ / AI / WEB</text>
+    <g fill="url(#bars)">
+      <rect x="801" y="189" width="10" height="40" rx="5"><animate attributeName="height" values="32;58;32" dur="1.05s" begin="-.3s" repeatCount="indefinite"/><animate attributeName="y" values="193;180;193" dur="1.05s" begin="-.3s" repeatCount="indefinite"/></rect>
+      <rect x="822" y="169" width="10" height="80" rx="5"><animate attributeName="height" values="61;99;61" dur="1.2s" begin="-.8s" repeatCount="indefinite"/><animate attributeName="y" values="179;160;179" dur="1.2s" begin="-.8s" repeatCount="indefinite"/></rect>
+      <rect x="843" y="181" width="10" height="57" rx="5"><animate attributeName="height" values="48;84;48" dur=".9s" begin="-.2s" repeatCount="indefinite"/><animate attributeName="y" values="186;168;186" dur=".9s" begin="-.2s" repeatCount="indefinite"/></rect>
+      <rect x="864" y="155" width="10" height="107" rx="5"><animate attributeName="height" values="84;119;84" dur="1.35s" begin="-.6s" repeatCount="indefinite"/><animate attributeName="y" values="166;149;166" dur="1.35s" begin="-.6s" repeatCount="indefinite"/></rect>
+      <rect x="885" y="177" width="10" height="65" rx="5"><animate attributeName="height" values="52;89;52" dur="1.1s" begin="-.9s" repeatCount="indefinite"/><animate attributeName="y" values="183;164;183" dur="1.1s" begin="-.9s" repeatCount="indefinite"/></rect>
+      <rect x="906" y="164" width="10" height="91" rx="5"><animate attributeName="height" values="74;112;74" dur=".95s" begin="-.4s" repeatCount="indefinite"/><animate attributeName="y" values="172;153;172" dur=".95s" begin="-.4s" repeatCount="indefinite"/></rect>
+      <rect x="927" y="186" width="10" height="46" rx="5"><animate attributeName="height" values="38;73;38" dur="1.25s" begin="-.75s" repeatCount="indefinite"/><animate attributeName="y" values="190;172;190" dur="1.25s" begin="-.75s" repeatCount="indefinite"/></rect>
+      <rect x="948" y="153" width="10" height="111" rx="5"><animate attributeName="height" values="89;123;89" dur="1.15s" begin="-.1s" repeatCount="indefinite"/><animate attributeName="y" values="163;146;163" dur="1.15s" begin="-.1s" repeatCount="indefinite"/></rect>
+      <rect x="969" y="174" width="10" height="70" rx="5"><animate attributeName="height" values="57;93;57" dur=".85s" begin="-.65s" repeatCount="indefinite"/><animate attributeName="y" values="181;163;181" dur=".85s" begin="-.65s" repeatCount="indefinite"/></rect>
+      <rect x="990" y="161" width="10" height="96" rx="5"><animate attributeName="height" values="79;116;79" dur="1.3s" begin="-.45s" repeatCount="indefinite"/><animate attributeName="y" values="169;151;169" dur="1.3s" begin="-.45s" repeatCount="indefinite"/></rect>
+      <rect x="1011" y="184" width="10" height="50" rx="5"><animate attributeName="height" values="42;78;42" dur="1.05s" begin="-.85s" repeatCount="indefinite"/><animate attributeName="y" values="188;170;188" dur="1.05s" begin="-.85s" repeatCount="indefinite"/></rect>
+      <rect x="1032" y="169" width="10" height="81" rx="5"><animate attributeName="height" values="64;102;64" dur=".98s" begin="-.55s" repeatCount="indefinite"/><animate attributeName="y" values="177;158;177" dur=".98s" begin="-.55s" repeatCount="indefinite"/></rect>
+      <rect x="1053" y="190" width="10" height="38" rx="5"><animate attributeName="height" values="31;62;31" dur="1.2s" begin="-.15s" repeatCount="indefinite"/><animate attributeName="y" values="194;178;194" dur="1.2s" begin="-.15s" repeatCount="indefinite"/></rect>
+      <rect x="1074" y="178" width="10" height="63" rx="5"><animate attributeName="height" values="51;86;51" dur=".92s" begin="-.7s" repeatCount="indefinite"/><animate attributeName="y" values="184;167;184" dur=".92s" begin="-.7s" repeatCount="indefinite"/></rect>
+      <rect x="1095" y="194" width="10" height="30" rx="5"><animate attributeName="height" values="25;54;25" dur="1.1s" begin="-.35s" repeatCount="indefinite"/><animate attributeName="y" values="196;182;196" dur="1.1s" begin="-.35s" repeatCount="indefinite"/></rect>
+    </g>
+    <rect x="800" y="278" width="306" height="5" rx="2.5" fill="#DCD6F1" fill-opacity=".14"/>
+    <rect x="800" y="278" width="196" height="5" rx="2.5" fill="url(#accent)">
+      <animate attributeName="width" values="54;196;54" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="800" y="307" fill="#8984A8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11">IDEAS IN  /  SOLUTIONS OUT</text>
+    <circle cx="1108" cy="280.5" r="5" fill="#F472B6" fill-opacity=".22">
+      <animate attributeName="cx" values="800;1106;800" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1108" cy="280.5" r="2.5" fill="#F8D7F0">
+      <animate attributeName="cx" values="800;1106;800" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="74" y="373" fill="#746F8F" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="1.5">PROBLEM SOLVING  ·  FULL STACK  ·  GENERATIVE AI</text>
+  </g>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      animate, animateTransform, animateMotion { display: none; }
+    }
+  </style>
+</svg>

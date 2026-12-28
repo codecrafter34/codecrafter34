@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Thanks for stopping by</title>
+  <desc id="desc">A calm violet and cyan animated wave with a friendly closing message.</desc>
+  <defs>
+    <linearGradient id="wave" x1="80" y1="12" x2="1112" y2="174" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55E6F2"/>
+      <stop offset=".52" stop-color="#9A7BFF"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="surface" x1="0" y1="30" x2="1200" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101327"/>
+      <stop offset=".55" stop-color="#1B1634"/>
+      <stop offset="1" stop-color="#271738"/>
+    </linearGradient>
+    <clipPath id="round">
+      <rect width="1200" height="180" rx="22"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="180" fill="url(#surface)"/>
+    <path d="M-20 92C152 25 267 150 430 93S721 33 875 92s241 56 345-2v120H-20V92Z" fill="url(#wave)" fill-opacity=".17">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite" values="M-20 92C152 25 267 150 430 93S721 33 875 92s241 56 345-2v120H-20V92Z;M-20 92C135 142 267 35 430 93s292 62 445 0 241-55 345 2v120H-20V92Z;M-20 92C152 25 267 150 430 93S721 33 875 92s241 56 345-2v120H-20V92Z"/>
+    </path>
+    <path d="M-20 108C130 57 270 143 425 103s290-42 447 1 244 43 348-1" stroke="url(#wave)" stroke-opacity=".56" stroke-width="2">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite" values="M-20 108C130 57 270 143 425 103s290-42 447 1 244 43 348-1;M-20 108C130 145 270 64 425 103s290 50 447 1 244-50 348 1;M-20 108C130 57 270 143 425 103s290-42 447 1 244 43 348-1"/>
+    </path>
+    <text x="600" y="82" text-anchor="middle" fill="#F8F7FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="650">Thanks for stopping by</text>
+    <text x="600" y="111" text-anchor="middle" fill="#C4BDD9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Let’s build something meaningful together.</text>
+  </g>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      animate, animateTransform, animateMotion { display: none; }
+    }
+  </style>
+</svg>
