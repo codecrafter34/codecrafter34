@@ -383,6 +383,7 @@
   <rect x="1020" y="259" width="14" height="14" rx="2" fill="#0D171B"/>
   <rect x="1020" y="145" width="14" height="14" rx="2" fill="#145543"/>
   <rect x="1020" y="164" width="14" height="14" rx="2" fill="#145543"/>
+  <rect x="1020" y="183" width="14" height="14" rx="2" fill="#0D171B"/>
   <text x="30" y="298" fill="#738984" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="400">Dec 2025</text>
   <text x="1010" y="298" fill="#738984" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="400">Dec 2026</text>
 </svg>
